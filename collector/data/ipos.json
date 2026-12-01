@@ -1,40 +1,5 @@
 [
   {
-    "id": "01649408",
-    "name": "인텔리빅스",
-    "market": "코스닥",
-    "subscriptionStart": "2026-10-21",
-    "subscriptionEnd": "2026-10-22",
-    "listingDate": "2026-10-31",
-    "offerPrice": 9000,
-    "priceBand": [
-      7600,
-      9000
-    ],
-    "summary": "영상분석 AI와 생성형 AI 기반의 안전관제 플랫폼, AI 카메라 등 관제 인프라를 개발·공급해요.",
-    "financials": {
-      "year": 2025,
-      "revenue": 466.4,
-      "operatingProfit": 48.8
-    },
-    "competitiveness": "신고서에서는 VIX 2.0 엔진, Gen AMS 플랫폼, On-device AI 하드웨어를 모두 갖춘 풀스택 구조를 경쟁 요소로 내세워요. 2024년 7월 국내 기업 최초로 AI 경영시스템 국제표준(ISO 42001)을 획득했다고 설명해요.",
-    "floatShares": {
-      "shares": 2715067,
-      "ratio": 23.95
-    },
-    "lockupRatio": 6.14,
-    "underwriters": [
-      "미래에셋증권"
-    ],
-    "source": {
-      "doc": "[발행조건확정]증권신고서(지분증권)",
-      "asOf": "2026-10-20",
-      "rcptNo": "20261008000310",
-      "confirmRcptNo": "20261020000360"
-    },
-    "industry": "시스템ㆍ응용 소프트웨어 개발 및 공급업"
-  },
-  {
     "id": "01378005",
     "name": "이에스티",
     "market": "코스닥",
@@ -670,7 +635,7 @@
     "subscriptionStart": "2026-12-01",
     "subscriptionEnd": "2026-12-02",
     "listingDate": null,
-    "offerPrice": null,
+    "offerPrice": 16500,
     "priceBand": [
       13000,
       16500
@@ -686,14 +651,15 @@
       "shares": 4021887,
       "ratio": 37.95
     },
-    "lockupRatio": null,
+    "lockupRatio": 1.78,
     "underwriters": [
       "신영증권"
     ],
     "source": {
-      "doc": "[기재정정]증권신고서(지분증권)",
-      "asOf": "2026-11-18",
-      "rcptNo": "20261118000343"
+      "doc": "[발행조건확정]증권신고서(지분증권)",
+      "asOf": "2026-11-30",
+      "rcptNo": "20261118000343",
+      "confirmRcptNo": "20261130001191"
     },
     "industry": "응용 소프트웨어 개발 및 공급업"
   },
@@ -864,8 +830,8 @@
     ],
     "source": {
       "doc": "[기재정정]증권신고서(지분증권)",
-      "asOf": "2026-11-16",
-      "rcptNo": "20261116002218"
+      "asOf": "2026-12-01",
+      "rcptNo": "20261201000242"
     },
     "industry": "전동기, 발전기 및 전기 변환장치 제조업"
   },
