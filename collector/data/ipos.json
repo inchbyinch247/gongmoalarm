@@ -807,7 +807,7 @@
     "market": "코스닥",
     "subscriptionStart": "2026-12-11",
     "subscriptionEnd": "2026-12-14",
-    "listingDate": null,
+    "listingDate": "2026-12-22",
     "offerPrice": null,
     "priceBand": [
       8000,
@@ -863,9 +863,9 @@
       "미래에셋증권"
     ],
     "source": {
-      "doc": "증권신고서(지분증권)",
-      "asOf": "2026-11-17",
-      "rcptNo": "20261117000221"
+      "doc": "[기재정정]증권신고서(지분증권)",
+      "asOf": "2026-12-02",
+      "rcptNo": "20261202000342"
     },
     "industry": "동물용 사료 및 조제식품 제조업"
   },
@@ -902,38 +902,6 @@
       "rcptNo": "20261113001531"
     },
     "industry": "컴퓨터 시스템 통합 자문, 구축 및 관리업"
-  },
-  {
-    "id": "01912128",
-    "name": "태석광학",
-    "market": "코스닥",
-    "subscriptionStart": "2026-12-14",
-    "subscriptionEnd": "2026-12-15",
-    "listingDate": null,
-    "offerPrice": null,
-    "priceBand": [
-      17500,
-      20200
-    ],
-    "summary": "선글라스·안경 등 아이웨어를 중심으로 가방·스카프 같은 패션잡화를 기획해 홈쇼핑·면세점·백화점 등에서 판매해요.",
-    "financials": {
-      "year": 2025,
-      "revenue": 798,
-      "operatingProfit": 149.2
-    },
-    "competitiveness": "신고서에서는 상품기획부터 디자인, 제조, 품질관리, 유통까지 잇는 End-to-End 밸류체인과 다층적 브랜드 포트폴리오를 경쟁 요소로 내세워요. 홈쇼핑에서 검증된 판매역량을 면세점·백화점 등으로 넓혔다고 설명해요.",
-    "floatShares": null,
-    "lockupRatio": null,
-    "underwriters": [
-      "신한투자증권",
-      "대신증권"
-    ],
-    "source": {
-      "doc": "증권신고서(지분증권)",
-      "asOf": "2026-11-12",
-      "rcptNo": "20261112000748"
-    },
-    "industry": "기타 의료용 기기 제조업"
   },
   {
     "id": "00208709",
@@ -1073,6 +1041,38 @@
       "rcptNo": "20261120000538"
     },
     "industry": "그 외 기타 화학제품 제조업"
+  },
+  {
+    "id": "01912128",
+    "name": "태석광학",
+    "market": "코스닥",
+    "subscriptionStart": "2027-01-18",
+    "subscriptionEnd": "2027-01-19",
+    "listingDate": null,
+    "offerPrice": null,
+    "priceBand": [
+      17500,
+      20200
+    ],
+    "summary": "선글라스·안경 등 아이웨어를 중심으로 가방·스카프 같은 패션잡화를 기획해 홈쇼핑·면세점·백화점 등에서 판매해요.",
+    "financials": {
+      "year": 2025,
+      "revenue": 798,
+      "operatingProfit": 149.2
+    },
+    "competitiveness": "신고서에서는 상품기획부터 디자인, 제조, 품질관리, 유통까지 잇는 End-to-End 밸류체인과 다층적 브랜드 포트폴리오를 경쟁 요소로 내세워요. 홈쇼핑에서 검증된 판매역량을 면세점·백화점 등으로 넓혔다고 설명해요.",
+    "floatShares": null,
+    "lockupRatio": null,
+    "underwriters": [
+      "신한투자증권",
+      "대신증권"
+    ],
+    "source": {
+      "doc": "[기재정정]증권신고서(지분증권)",
+      "asOf": "2026-12-02",
+      "rcptNo": "20261202000378"
+    },
+    "industry": "기타 의료용 기기 제조업"
   },
   {
     "id": "01077540",
