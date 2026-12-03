@@ -35,41 +35,6 @@
     "industry": "그 외 기타 전자 부품 제조업"
   },
   {
-    "id": "00579342",
-    "name": "영광",
-    "market": "코스닥",
-    "subscriptionStart": "2026-10-22",
-    "subscriptionEnd": "2026-10-23",
-    "listingDate": "2026-11-02",
-    "offerPrice": 17000,
-    "priceBand": [
-      14000,
-      17000
-    ],
-    "summary": "선박 기관실 모듈 등 조선해양 기자재와 플랜트용 화공기기·스키드·모듈을 주문 제작해 공급해요.",
-    "financials": {
-      "year": 2025,
-      "revenue": 1131.3,
-      "operatingProfit": 123
-    },
-    "competitiveness": "신고서에서는 조선해양과 플랜트에서 쌓은 복합 제작·Package 통합 능력, 화공기기 단품 제작과 Skid·Module 통합을 함께 수행하는 점을 경쟁 요소로 내세워요.",
-    "floatShares": {
-      "shares": 2870800,
-      "ratio": 31.75
-    },
-    "lockupRatio": 0.87,
-    "underwriters": [
-      "한국투자증권"
-    ],
-    "source": {
-      "doc": "[발행조건확정]증권신고서(지분증권)",
-      "asOf": "2026-10-21",
-      "rcptNo": "20261008000623",
-      "confirmRcptNo": "20261021000239"
-    },
-    "industry": "수상 금속 골조 구조재 제조업"
-  },
-  {
     "id": "01956751",
     "name": "래블업",
     "market": "코스닥",
@@ -634,7 +599,7 @@
     "market": "코스닥",
     "subscriptionStart": "2026-12-01",
     "subscriptionEnd": "2026-12-02",
-    "listingDate": null,
+    "listingDate": "2026-12-11",
     "offerPrice": 16500,
     "priceBand": [
       13000,
@@ -772,7 +737,7 @@
     "market": "코스닥",
     "subscriptionStart": "2026-12-09",
     "subscriptionEnd": "2026-12-10",
-    "listingDate": null,
+    "listingDate": "2026-12-21",
     "offerPrice": null,
     "priceBand": [
       10000,
@@ -864,8 +829,8 @@
     ],
     "source": {
       "doc": "[기재정정]증권신고서(지분증권)",
-      "asOf": "2026-12-02",
-      "rcptNo": "20261202000342"
+      "asOf": "2026-12-03",
+      "rcptNo": "20261203000078"
     },
     "industry": "동물용 사료 및 조제식품 제조업"
   },
