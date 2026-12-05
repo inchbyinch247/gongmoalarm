@@ -1,40 +1,5 @@
 [
   {
-    "id": "01378005",
-    "name": "이에스티",
-    "market": "코스닥",
-    "subscriptionStart": "2026-10-22",
-    "subscriptionEnd": "2026-10-23",
-    "listingDate": "2026-11-04",
-    "offerPrice": 12400,
-    "priceBand": [
-      10600,
-      12400
-    ],
-    "summary": "디스플레이와 반도체 제조 공정에 쓰이는 정전척을 개발·제조·판매하고 재생해요.",
-    "financials": {
-      "year": 2025,
-      "revenue": 354.2,
-      "operatingProfit": -0.7
-    },
-    "competitiveness": "신고서에서는 디스플레이용 대면적·모듈형부터 반도체용까지 갖춘 정전척 토탈 솔루션과 고객 공정 조건에 맞춘 기술 대응 역량을 경쟁 요소로 내세워요. 주요 특허를 국내 47건, 해외 4건 등록했다고 설명해요.",
-    "floatShares": {
-      "shares": 5243400,
-      "ratio": 37.68
-    },
-    "lockupRatio": 0.24,
-    "underwriters": [
-      "대신증권"
-    ],
-    "source": {
-      "doc": "[발행조건확정]증권신고서(지분증권)",
-      "asOf": "2026-10-21",
-      "rcptNo": "20261020000144",
-      "confirmRcptNo": "20261021000363"
-    },
-    "industry": "그 외 기타 전자 부품 제조업"
-  },
-  {
     "id": "01835829",
     "name": "바로팜",
     "market": "코스닥",
