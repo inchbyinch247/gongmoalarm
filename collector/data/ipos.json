@@ -634,7 +634,7 @@
     "subscriptionStart": "2026-12-09",
     "subscriptionEnd": "2026-12-10",
     "listingDate": null,
-    "offerPrice": null,
+    "offerPrice": 10000,
     "priceBand": [
       12300,
       16600
@@ -650,14 +650,15 @@
       "shares": 3322710,
       "ratio": 38.88
     },
-    "lockupRatio": null,
+    "lockupRatio": 0.01,
     "underwriters": [
       "대신증권"
     ],
     "source": {
-      "doc": "[기재정정]증권신고서(지분증권)",
-      "asOf": "2026-11-25",
-      "rcptNo": "20261125000586"
+      "doc": "[발행조건확정]증권신고서(지분증권)",
+      "asOf": "2026-12-08",
+      "rcptNo": "20261125000586",
+      "confirmRcptNo": "20261208000291"
     },
     "industry": "응용 소프트웨어 개발 및 공급업"
   },
@@ -668,7 +669,7 @@
     "subscriptionStart": "2026-12-09",
     "subscriptionEnd": "2026-12-10",
     "listingDate": "2026-12-21",
-    "offerPrice": null,
+    "offerPrice": 8000,
     "priceBand": [
       10000,
       13000
@@ -684,15 +685,16 @@
       "shares": 5474628,
       "ratio": 37.5
     },
-    "lockupRatio": null,
+    "lockupRatio": 0.08,
     "underwriters": [
       "한국투자증권",
       "BNK투자증권"
     ],
     "source": {
-      "doc": "[기재정정]증권신고서(지분증권)",
-      "asOf": "2026-11-18",
-      "rcptNo": "20261118000136"
+      "doc": "[발행조건확정]증권신고서(지분증권)",
+      "asOf": "2026-12-08",
+      "rcptNo": "20261118000136",
+      "confirmRcptNo": "20261208000137"
     },
     "industry": "응용 소프트웨어 개발 및 공급업"
   },
@@ -833,76 +835,6 @@
     "industry": "배전반 및 전기 자동제어반 제조업"
   },
   {
-    "id": "01044092",
-    "name": "이나인페이",
-    "market": "코스닥",
-    "subscriptionStart": "2026-12-16",
-    "subscriptionEnd": "2026-12-17",
-    "listingDate": null,
-    "offerPrice": null,
-    "priceBand": [
-      7500,
-      10500
-    ],
-    "summary": "국내 체류 외국인을 대상으로 모바일 앱 E9pay를 통해 해외송금과 국내송금, 기업송금 서비스를 제공해요.",
-    "financials": {
-      "year": 2025,
-      "revenue": 647.1,
-      "operatingProfit": 237.3
-    },
-    "competitiveness": "신고서에서는 복합 인허가와 ISMS-P·PCI-DSS 인증 체계, 국내외 은행 및 MTO 파트너 네트워크, 다국어 고객지원 체계를 경쟁 요소로 내세워요.",
-    "floatShares": {
-      "shares": 6929055,
-      "ratio": 28.73
-    },
-    "lockupRatio": null,
-    "underwriters": [
-      "한국투자증권"
-    ],
-    "source": {
-      "doc": "증권신고서(지분증권)",
-      "asOf": "2026-11-17",
-      "rcptNo": "20261117000140"
-    },
-    "industry": "그 외 기타 금융 지원 서비스업"
-  },
-  {
-    "id": "01182790",
-    "name": "범한메카텍",
-    "market": "코스닥",
-    "subscriptionStart": "2026-12-17",
-    "subscriptionEnd": "2026-12-18",
-    "listingDate": null,
-    "offerPrice": null,
-    "priceBand": [
-      22800,
-      28000
-    ],
-    "summary": "압력용기·열교환기 같은 에너지 생산 기자재와 HRSG·플랜트 모듈, 원전·SMR 등 발전 기자재를 주문제작해 공급해요.",
-    "financials": {
-      "year": 2025,
-      "revenue": 4151.1,
-      "operatingProfit": 136.9
-    },
-    "competitiveness": "신고서에서는 ASME 등 국제 인증과 Saudi Aramco 등 글로벌 발주처의 승인업체 등재, 최대 3,000톤급 초대형 제품을 제작해 해상으로 출하할 수 있는 생산설비를 경쟁 요소로 내세워요.",
-    "floatShares": {
-      "shares": 391500,
-      "ratio": 25.6
-    },
-    "lockupRatio": null,
-    "underwriters": [
-      "NH투자증권",
-      "유진증권",
-      "BNK투자증권"
-    ],
-    "source": {
-      "doc": "증권신고서(지분증권)",
-      "asOf": "2026-11-24",
-      "rcptNo": "20261124000540"
-    },
-    "industry": "산업용 난방 보일러, 금속탱크 및 유사 용기 제조업"
-  },
-  {
     "id": "01013612",
     "name": "피지티",
     "market": "코스닥",
@@ -931,9 +863,9 @@
       "유안타증권"
     ],
     "source": {
-      "doc": "증권신고서(지분증권)",
-      "asOf": "2026-11-20",
-      "rcptNo": "20261120000538"
+      "doc": "[기재정정]증권신고서(지분증권)",
+      "asOf": "2026-12-07",
+      "rcptNo": "20261207000174"
     },
     "industry": "그 외 기타 화학제품 제조업"
   },
@@ -970,6 +902,40 @@
     "industry": "기타 의료용 기기 제조업"
   },
   {
+    "id": "01044092",
+    "name": "이나인페이",
+    "market": "코스닥",
+    "subscriptionStart": "2027-01-19",
+    "subscriptionEnd": "2027-01-20",
+    "listingDate": null,
+    "offerPrice": null,
+    "priceBand": [
+      7500,
+      10500
+    ],
+    "summary": "국내 체류 외국인을 대상으로 모바일 앱 E9pay를 통해 해외송금과 국내송금, 기업송금 서비스를 제공해요.",
+    "financials": {
+      "year": 2025,
+      "revenue": 647.1,
+      "operatingProfit": 237.3
+    },
+    "competitiveness": "신고서에서는 복합 인허가와 ISMS-P·PCI-DSS 인증 체계, 국내외 은행 및 MTO 파트너 네트워크, 다국어 고객지원 체계를 경쟁 요소로 내세워요.",
+    "floatShares": {
+      "shares": 6929055,
+      "ratio": 28.73
+    },
+    "lockupRatio": null,
+    "underwriters": [
+      "한국투자증권"
+    ],
+    "source": {
+      "doc": "[기재정정]증권신고서(지분증권)",
+      "asOf": "2026-12-08",
+      "rcptNo": "20261208000242"
+    },
+    "industry": "그 외 기타 금융 지원 서비스업"
+  },
+  {
     "id": "01077540",
     "name": "씨아이에스케미칼",
     "market": "코스닥",
@@ -1002,5 +968,41 @@
       "rcptNo": "20261127001324"
     },
     "industry": "알루미늄 제련, 정련 및 합금 제조업"
+  },
+  {
+    "id": "01182790",
+    "name": "범한메카텍",
+    "market": "코스닥",
+    "subscriptionStart": "2027-01-25",
+    "subscriptionEnd": "2027-01-26",
+    "listingDate": null,
+    "offerPrice": null,
+    "priceBand": [
+      22800,
+      28000
+    ],
+    "summary": "압력용기·열교환기 같은 에너지 생산 기자재와 HRSG·플랜트 모듈, 원전·SMR 등 발전 기자재를 주문제작해 공급해요.",
+    "financials": {
+      "year": 2025,
+      "revenue": 4151.1,
+      "operatingProfit": 136.9
+    },
+    "competitiveness": "신고서에서는 ASME 등 국제 인증과 Saudi Aramco 등 글로벌 발주처의 승인업체 등재, 최대 3,000톤급 초대형 제품을 제작해 해상으로 출하할 수 있는 생산설비를 경쟁 요소로 내세워요.",
+    "floatShares": {
+      "shares": 391500,
+      "ratio": 25.6
+    },
+    "lockupRatio": null,
+    "underwriters": [
+      "NH투자증권",
+      "유진증권",
+      "BNK투자증권"
+    ],
+    "source": {
+      "doc": "[기재정정]증권신고서(지분증권)",
+      "asOf": "2026-12-07",
+      "rcptNo": "20261207000209"
+    },
+    "industry": "산업용 난방 보일러, 금속탱크 및 유사 용기 제조업"
   }
 ]
