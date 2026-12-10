@@ -705,7 +705,7 @@
     "subscriptionStart": "2026-12-11",
     "subscriptionEnd": "2026-12-14",
     "listingDate": "2026-12-22",
-    "offerPrice": null,
+    "offerPrice": 6000,
     "priceBand": [
       8000,
       11000
@@ -721,14 +721,15 @@
       "shares": 5841640,
       "ratio": 40.12
     },
-    "lockupRatio": null,
+    "lockupRatio": 1.85,
     "underwriters": [
       "한국투자증권"
     ],
     "source": {
-      "doc": "[기재정정]증권신고서(지분증권)",
-      "asOf": "2026-12-01",
-      "rcptNo": "20261201000242"
+      "doc": "[발행조건확정]증권신고서(지분증권)",
+      "asOf": "2026-12-10",
+      "rcptNo": "20261201000242",
+      "confirmRcptNo": "20261210000521"
     },
     "industry": "전동기, 발전기 및 전기 변환장치 제조업"
   },
