@@ -35,41 +35,6 @@
     "industry": "전자상거래 소매 중개업"
   },
   {
-    "id": "00784184",
-    "name": "동원파츠",
-    "market": "코스닥",
-    "subscriptionStart": "2026-11-02",
-    "subscriptionEnd": "2026-11-03",
-    "listingDate": "2026-11-10",
-    "offerPrice": 26500,
-    "priceBand": [
-      23000,
-      26500
-    ],
-    "summary": "반도체 장비용 샤워헤드·챔버파츠·히터 등 정밀부품을 고객 맞춤형으로 제조해 공급해요.",
-    "financials": {
-      "year": 2025,
-      "revenue": 922.5,
-      "operatingProfit": 77.6
-    },
-    "competitiveness": "신고서에서는 설계부터 검사까지 9개 전 공정을 사내에서 수행하는 One-Stop Solution과 시제품 대응 조직 RPS를 경쟁 요소로 내세워요.",
-    "floatShares": {
-      "shares": 2734201,
-      "ratio": 29.47
-    },
-    "lockupRatio": null,
-    "underwriters": [
-      "삼성증권"
-    ],
-    "source": {
-      "doc": "[발행조건확정]증권신고서(지분증권)",
-      "asOf": "2026-10-30",
-      "rcptNo": "20261023000331",
-      "confirmRcptNo": "20261030000113"
-    },
-    "industry": "반도체 제조용 기계 제조업"
-  },
-  {
     "id": "01863318",
     "name": "넥스아이",
     "market": "코스닥",
@@ -633,7 +598,7 @@
     "market": "코스닥",
     "subscriptionStart": "2026-12-09",
     "subscriptionEnd": "2026-12-10",
-    "listingDate": null,
+    "listingDate": "2026-12-18",
     "offerPrice": 10000,
     "priceBand": [
       12300,
@@ -739,8 +704,8 @@
     "market": "코스닥",
     "subscriptionStart": "2026-12-14",
     "subscriptionEnd": "2026-12-15",
-    "listingDate": null,
-    "offerPrice": null,
+    "listingDate": "2026-12-23",
+    "offerPrice": 11500,
     "priceBand": [
       9500,
       11500
@@ -756,14 +721,15 @@
       "shares": 2250000,
       "ratio": 31.84
     },
-    "lockupRatio": null,
+    "lockupRatio": 1.07,
     "underwriters": [
       "미래에셋증권"
     ],
     "source": {
-      "doc": "[기재정정]증권신고서(지분증권)",
-      "asOf": "2026-12-03",
-      "rcptNo": "20261203000078"
+      "doc": "[발행조건확정]증권신고서(지분증권)",
+      "asOf": "2026-12-11",
+      "rcptNo": "20261203000078",
+      "confirmRcptNo": "20261211000512"
     },
     "industry": "동물용 사료 및 조제식품 제조업"
   },
@@ -774,7 +740,7 @@
     "subscriptionStart": "2026-12-14",
     "subscriptionEnd": "2026-12-15",
     "listingDate": null,
-    "offerPrice": null,
+    "offerPrice": 8000,
     "priceBand": [
       9700,
       12200
@@ -790,14 +756,15 @@
       "shares": 4166180,
       "ratio": 29.07
     },
-    "lockupRatio": null,
+    "lockupRatio": 0,
     "underwriters": [
       "삼성증권"
     ],
     "source": {
-      "doc": "[기재정정]증권신고서(지분증권)",
-      "asOf": "2026-11-13",
-      "rcptNo": "20261113001531"
+      "doc": "[발행조건확정]증권신고서(지분증권)",
+      "asOf": "2026-12-11",
+      "rcptNo": "20261113001531",
+      "confirmRcptNo": "20261211000401"
     },
     "industry": "컴퓨터 시스템 통합 자문, 구축 및 관리업"
   },
