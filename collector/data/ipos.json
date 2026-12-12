@@ -1,40 +1,5 @@
 [
   {
-    "id": "01835829",
-    "name": "바로팜",
-    "market": "코스닥",
-    "subscriptionStart": "2026-11-02",
-    "subscriptionEnd": "2026-11-03",
-    "listingDate": "2026-11-11",
-    "offerPrice": 16400,
-    "priceBand": [
-      16400,
-      20200
-    ],
-    "summary": "약국이 여러 도매상의 의약품을 비교·주문·결제할 수 있는 통합 플랫폼 '바로팜'을 운영해요.",
-    "financials": {
-      "year": 2025,
-      "revenue": 967.2,
-      "operatingProfit": -39.3
-    },
-    "competitiveness": "신고서에서는 서로 다른 전산 규격의 다수 도매업체 재고·가격을 연동·표준화해 한 화면에서 비교·주문하게 하는 점을 경쟁 요소로 내세워요. 플랫폼에서 쌓이는 거래 데이터를 사업 전반에 활용하는 선순환 구조도 강조해요.",
-    "floatShares": {
-      "shares": 3629716,
-      "ratio": 30.38
-    },
-    "lockupRatio": 0,
-    "underwriters": [
-      "미래에셋증권"
-    ],
-    "source": {
-      "doc": "[발행조건확정]증권신고서(지분증권)",
-      "asOf": "2026-10-30",
-      "rcptNo": "20261015000345",
-      "confirmRcptNo": "20261030000396"
-    },
-    "industry": "전자상거래 소매 중개업"
-  },
-  {
     "id": "01863318",
     "name": "넥스아이",
     "market": "코스닥",
