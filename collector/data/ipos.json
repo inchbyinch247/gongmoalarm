@@ -1,40 +1,5 @@
 [
   {
-    "id": "01863318",
-    "name": "넥스아이",
-    "market": "코스닥",
-    "subscriptionStart": "2026-11-03",
-    "subscriptionEnd": "2026-11-04",
-    "listingDate": "2026-11-12",
-    "offerPrice": 8000,
-    "priceBand": [
-      10500,
-      13000
-    ],
-    "summary": "면역항암제 불응인자를 발굴하는 NEXORA 플랫폼을 바탕으로 항체 기반 항암 신약을 연구개발해요.",
-    "financials": {
-      "year": 2025,
-      "revenue": 51.1,
-      "operatingProfit": -165.2
-    },
-    "competitiveness": "신고서에서는 불응암 모델과 임상 샘플 분석 데이터를 통합해 불응 원인 규명부터 후보물질 도출, 바이오마커 검증까지 수행하는 NEXORA 플랫폼을 차별화 요소로 내세워요.",
-    "floatShares": {
-      "shares": 16947525,
-      "ratio": 37.03
-    },
-    "lockupRatio": 0.06,
-    "underwriters": [
-      "한국투자증권"
-    ],
-    "source": {
-      "doc": "[발행조건확정]증권신고서(지분증권)",
-      "asOf": "2026-10-30",
-      "rcptNo": "20261016000268",
-      "confirmRcptNo": "20261030000467"
-    },
-    "industry": "의학 및 약학 연구개발업"
-  },
-  {
     "id": "00960234",
     "name": "영광와이케이엠씨",
     "market": "코스닥",
