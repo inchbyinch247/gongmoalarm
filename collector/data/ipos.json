@@ -1,40 +1,5 @@
 [
   {
-    "id": "00960234",
-    "name": "영광와이케이엠씨",
-    "market": "코스닥",
-    "subscriptionStart": "2026-11-04",
-    "subscriptionEnd": "2026-11-05",
-    "listingDate": "2026-11-16",
-    "offerPrice": 11000,
-    "priceBand": [
-      9400,
-      11000
-    ],
-    "summary": "반도체·디스플레이 제조장비용 핵심부품의 정밀가공, 플라즈마 아노다이징 등 표면처리, 정밀세정을 제공해요.",
-    "financials": {
-      "year": 2025,
-      "revenue": 516.1,
-      "operatingProfit": 44.8
-    },
-    "competitiveness": "신고서에서는 정밀가공·표면처리·정밀세정·조립을 한 번에 수행하는 One-Stop 생산체계와 고객 맞춤형 솔루션을 품질 경쟁력 요소로 내세워요.",
-    "floatShares": {
-      "shares": 5041041,
-      "ratio": 34.86
-    },
-    "lockupRatio": 7.21,
-    "underwriters": [
-      "대신증권"
-    ],
-    "source": {
-      "doc": "[발행조건확정]증권신고서(지분증권)",
-      "asOf": "2026-11-03",
-      "rcptNo": "20261030000616",
-      "confirmRcptNo": "20261103000312"
-    },
-    "industry": "그 외 기타 금속 가공업"
-  },
-  {
     "id": "01658035",
     "name": "옵토닉스",
     "market": "코스닥",
