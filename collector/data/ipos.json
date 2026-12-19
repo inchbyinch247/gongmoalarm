@@ -1,40 +1,5 @@
 [
   {
-    "id": "01797635",
-    "name": "에이엘로봇",
-    "market": "코스닥",
-    "subscriptionStart": "2026-11-06",
-    "subscriptionEnd": "2026-11-09",
-    "listingDate": "2026-11-18",
-    "offerPrice": 17600,
-    "priceBand": [
-      15700,
-      17600
-    ],
-    "summary": "로봇용 힘/토크센서와 모터 제어장치 등 융합 제어장치를 개발·공급해요.",
-    "financials": {
-      "year": 2025,
-      "revenue": 149.8,
-      "operatingProfit": -13.4
-    },
-    "competitiveness": "신고서에서는 글로벌 Top Tier 수준의 측정 정밀도와 가격 경쟁력, 고객사 장비 사양에 맞춰 제어 파라미터를 최적화하는 맞춤형 대응을 경쟁 요소로 내세워요.",
-    "floatShares": {
-      "shares": 4218360,
-      "ratio": 35.01
-    },
-    "lockupRatio": 1.13,
-    "underwriters": [
-      "대신증권"
-    ],
-    "source": {
-      "doc": "[발행조건확정]증권신고서(지분증권)",
-      "asOf": "2026-11-04",
-      "rcptNo": "20261030000140",
-      "confirmRcptNo": "20261104000314"
-    },
-    "industry": "기타 기계 및 장비 제조업"
-  },
-  {
     "id": "01025617",
     "name": "하나에어로다이내믹스",
     "market": "코스닥",
