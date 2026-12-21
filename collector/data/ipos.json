@@ -1,40 +1,5 @@
 [
   {
-    "id": "01025617",
-    "name": "하나에어로다이내믹스",
-    "market": "코스닥",
-    "subscriptionStart": "2026-11-10",
-    "subscriptionEnd": "2026-11-11",
-    "listingDate": "2026-11-20",
-    "offerPrice": 5700,
-    "priceBand": [
-      4700,
-      5700
-    ],
-    "summary": "항공기 구조 부품과 치공구를 제조하고 항공기 기체 구조물 조립까지 수행해요.",
-    "financials": {
-      "year": 2025,
-      "revenue": 332.9,
-      "operatingProfit": 49.9
-    },
-    "competitiveness": "신고서에서는 치공구 설계부터 부품 제조, 조립까지 한 회사에서 수행하는 One-stop 엔지니어링과 BELL·AIRBUS의 공정 승인 보유를 경쟁 요소로 내세워요.",
-    "floatShares": {
-      "shares": 5465381,
-      "ratio": 30.83
-    },
-    "lockupRatio": 4.16,
-    "underwriters": [
-      "아이비케이투자증권"
-    ],
-    "source": {
-      "doc": "[발행조건확정]증권신고서(지분증권)",
-      "asOf": "2026-11-09",
-      "rcptNo": "20261109000048",
-      "confirmRcptNo": "20261109000163"
-    },
-    "industry": "항공기용 부품 제조업"
-  },
-  {
     "id": "01705740",
     "name": "엠비디",
     "market": "코스닥",
@@ -104,42 +69,6 @@
       "confirmRcptNo": "20261117000109"
     },
     "industry": "기타 무선 통신장비 제조업"
-  },
-  {
-    "id": "00299109",
-    "name": "에스에프씨",
-    "market": "코스피",
-    "subscriptionStart": "2026-11-18",
-    "subscriptionEnd": "2026-11-19",
-    "listingDate": null,
-    "offerPrice": null,
-    "priceBand": [
-      31600,
-      36100
-    ],
-    "summary": "OLED 발광소재와 바이오 형광소재, 반도체 포토공정용 소재를 연구·개발·생산해요.",
-    "financials": {
-      "year": 2026,
-      "revenue": 1607.9,
-      "operatingProfit": 216.7
-    },
-    "competitiveness": "신고서에서는 분자진단용 광학소재와 올리고 합성 기술을 함께 갖춰 Probe 제품을 원재료부터 완제품까지 일괄 생산하는 수직계열화를 경쟁 요소로 내세워요.",
-    "floatShares": {
-      "shares": 4895920,
-      "ratio": 24.17
-    },
-    "lockupRatio": null,
-    "underwriters": [
-      "미래에셋증권",
-      "한국투자증권",
-      "삼성증권"
-    ],
-    "source": {
-      "doc": "[기재정정]증권신고서(지분증권)",
-      "asOf": "2026-11-04",
-      "rcptNo": "20261104000099"
-    },
-    "industry": "그 외 기타 분류 안된 화학제품 제조업"
   },
   {
     "id": "01938746",
