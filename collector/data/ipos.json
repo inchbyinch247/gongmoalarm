@@ -548,8 +548,8 @@
     ],
     "source": {
       "doc": "[기재정정]증권신고서(지분증권)",
-      "asOf": "2026-12-08",
-      "rcptNo": "20261208000242"
+      "asOf": "2026-12-21",
+      "rcptNo": "20261221000229"
     },
     "industry": "그 외 기타 금융 지원 서비스업"
   },
@@ -657,5 +657,39 @@
       "rcptNo": "20261216000283"
     },
     "industry": "그 외 기타 화학제품 제조업"
+  },
+  {
+    "id": "01625480",
+    "name": "바이다",
+    "market": "코스닥",
+    "subscriptionStart": "2027-02-02",
+    "subscriptionEnd": "2027-02-03",
+    "listingDate": null,
+    "offerPrice": null,
+    "priceBand": [
+      7000,
+      9000
+    ],
+    "summary": "도로·교통 인프라용 밀리미터파 레이더 센서 BSR 시리즈 등 레이더 기반 검지 제품과 솔루션을 개발·공급해요.",
+    "financials": {
+      "year": 2025,
+      "revenue": 144.3,
+      "operatingProfit": -52.6
+    },
+    "competitiveness": "신고서에서는 레이더 하드웨어와 안테나·고주파 회로 설계, 신호처리 알고리즘 등 핵심기술의 내재화를 경쟁 요소로 내세워요. 도로 굴착이 필요한 기존 루프 방식과 달리 비매설식이라 설치·교체 시 교통통제를 줄일 수 있다고 설명해요.",
+    "floatShares": {
+      "shares": 16148992,
+      "ratio": 34.6
+    },
+    "lockupRatio": null,
+    "underwriters": [
+      "NH투자증권"
+    ],
+    "source": {
+      "doc": "증권신고서(지분증권)",
+      "asOf": "2026-12-21",
+      "rcptNo": "20261221000270"
+    },
+    "industry": "그 외 기타 전자 부품 제조업"
   }
 ]
