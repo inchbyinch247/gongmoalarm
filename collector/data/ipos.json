@@ -554,6 +554,40 @@
     "industry": "그 외 기타 금융 지원 서비스업"
   },
   {
+    "id": "01076240",
+    "name": "비앤비코리아",
+    "market": "코스닥",
+    "subscriptionStart": "2027-01-21",
+    "subscriptionEnd": "2027-01-22",
+    "listingDate": null,
+    "offerPrice": null,
+    "priceBand": [
+      60000,
+      70000
+    ],
+    "summary": "화장품의 기획, 디자인 개발, 제형 개발, 생산 전 과정을 지원하는 화장품 ODM 사업을 영위해요.",
+    "financials": {
+      "year": 2025,
+      "revenue": 1411.7,
+      "operatingProfit": 262.1
+    },
+    "competitiveness": "신고서에서는 자체 브랜드 운영 경험으로 쌓은 브랜드사 관점의 기획·개발 역량과 맞춤형 시제품 제안 역량을 경쟁 요소로 내세워요. 이를 바탕으로 달바글로벌, 에이피알의 핵심 파트너로 선정되어 제품을 공급한다고 설명해요.",
+    "floatShares": {
+      "shares": 2053000,
+      "ratio": 33.01
+    },
+    "lockupRatio": null,
+    "underwriters": [
+      "미래에셋증권"
+    ],
+    "source": {
+      "doc": "증권신고서(지분증권)",
+      "asOf": "2026-12-23",
+      "rcptNo": "20261223000712"
+    },
+    "industry": "화장품 제조업"
+  },
+  {
     "id": "01077540",
     "name": "씨아이에스케미칼",
     "market": "코스닥",
