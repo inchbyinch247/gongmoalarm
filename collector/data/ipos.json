@@ -1,40 +1,5 @@
 [
   {
-    "id": "01705740",
-    "name": "엠비디",
-    "market": "코스닥",
-    "subscriptionStart": "2026-11-12",
-    "subscriptionEnd": "2026-11-13",
-    "listingDate": "2026-11-24",
-    "offerPrice": 7000,
-    "priceBand": [
-      9600,
-      11700
-    ],
-    "summary": "실험 자동화 스크리닝 장비 ASFA와 신약 평가 CRO, 항암제 반응성 검사 OncoSensi를 제공해요.",
-    "financials": {
-      "year": 2025,
-      "revenue": 15.2,
-      "operatingProfit": -56.3
-    },
-    "competitiveness": "신고서에서는 유전자 변이 여부와 관계없이 환자 세포의 실제 약물 반응을 직접 측정하고, 전 공정을 자동화해 검사 재현성을 높인 점을 차별성으로 내세워요.",
-    "floatShares": {
-      "shares": 4878263,
-      "ratio": 34.06
-    },
-    "lockupRatio": 0,
-    "underwriters": [
-      "하나증권"
-    ],
-    "source": {
-      "doc": "[발행조건확정]증권신고서(지분증권)",
-      "asOf": "2026-11-10",
-      "rcptNo": "20261015000329",
-      "confirmRcptNo": "20261110000253"
-    },
-    "industry": "물질 검사, 측정 및 분석 기구 제조업"
-  },
-  {
     "id": "01705573",
     "name": "유캐스트",
     "market": "코스닥",
@@ -69,41 +34,6 @@
       "confirmRcptNo": "20261117000109"
     },
     "industry": "기타 무선 통신장비 제조업"
-  },
-  {
-    "id": "01938746",
-    "name": "아델",
-    "market": "코스닥",
-    "subscriptionStart": "2026-11-23",
-    "subscriptionEnd": "2026-11-24",
-    "listingDate": null,
-    "offerPrice": null,
-    "priceBand": [
-      18000,
-      25000
-    ],
-    "summary": "알츠하이머병 등 퇴행성 뇌질환을 겨냥한 병리 특이적 항체 치료제를 연구개발해요.",
-    "financials": {
-      "year": 2025,
-      "revenue": 620.6,
-      "operatingProfit": 494.2
-    },
-    "competitiveness": "신고서에서는 표적 단백질의 병리 특이적 형태(PSF)만 선택적으로 인식하는 항체 설계 접근을 차별점으로 내세워요. 이를 acK280 타우, ApoE4, 유리형 β2m 등 세 가지 표적으로 확장했다고 설명해요.",
-    "floatShares": {
-      "shares": 7861700,
-      "ratio": 36.29
-    },
-    "lockupRatio": null,
-    "underwriters": [
-      "삼성증권",
-      "미래에셋증권"
-    ],
-    "source": {
-      "doc": "[기재정정]증권신고서(지분증권)",
-      "asOf": "2026-11-11",
-      "rcptNo": "20261111000327"
-    },
-    "industry": "의학 및 약학 연구개발업"
   },
   {
     "id": "01880139",
@@ -652,8 +582,8 @@
     ],
     "source": {
       "doc": "[기재정정]증권신고서(지분증권)",
-      "asOf": "2026-12-07",
-      "rcptNo": "20261207000209"
+      "asOf": "2026-12-24",
+      "rcptNo": "20261224000178"
     },
     "industry": "산업용 난방 보일러, 금속탱크 및 유사 용기 제조업"
   },
