@@ -36,40 +36,6 @@
     "industry": "기타 무선 통신장비 제조업"
   },
   {
-    "id": "01880139",
-    "name": "케이엠에프",
-    "market": "코스닥",
-    "subscriptionStart": "2026-11-24",
-    "subscriptionEnd": "2026-11-25",
-    "listingDate": null,
-    "offerPrice": null,
-    "priceBand": [
-      15000,
-      17800
-    ],
-    "summary": "발효 기술로 효소·콤부차·애플사이다비니거 등 기능성 식품 소재를 개발·생산하고 OEM/ODM을 수행해요.",
-    "financials": {
-      "year": 2025,
-      "revenue": 257.5,
-      "operatingProfit": 143.7
-    },
-    "competitiveness": "신고서에서는 발효 기술에 TDS 전달 기술을 결합해 소재의 안정성과 제형 적용성을 높이고, 원료 개발부터 완제품 생산까지 잇는 수직계열화를 경쟁 요소로 내세워요.",
-    "floatShares": {
-      "shares": 3250187,
-      "ratio": 38.31
-    },
-    "lockupRatio": null,
-    "underwriters": [
-      "아이비케이투자증권"
-    ],
-    "source": {
-      "doc": "[기재정정]증권신고서(지분증권)",
-      "asOf": "2026-10-27",
-      "rcptNo": "20261027000388"
-    },
-    "industry": "동물용 사료 및 조제식품 제조업"
-  },
-  {
     "id": "01366675",
     "name": "에이엔에이치스트럭쳐",
     "market": "코스닥",
